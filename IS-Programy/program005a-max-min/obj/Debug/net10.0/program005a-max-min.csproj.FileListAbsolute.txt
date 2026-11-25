@@ -1,0 +1,15 @@
+C:\IS\github-PP-is-2026-sk1\IS-Programy\program005a-max-min\obj\Debug\net10.0\program005a-max-min.GeneratedMSBuildEditorConfig.editorconfig
+C:\IS\github-PP-is-2026-sk1\IS-Programy\program005a-max-min\obj\Debug\net10.0\program005a-max-min.AssemblyInfoInputs.cache
+C:\IS\github-PP-is-2026-sk1\IS-Programy\program005a-max-min\obj\Debug\net10.0\program005a-max-min.AssemblyInfo.cs
+C:\IS\github-PP-is-2026-sk1\IS-Programy\program005a-max-min\obj\Debug\net10.0\program005a-max-min.csproj.CoreCompileInputs.cache
+C:\IS\github-PP-is-2026-sk1\IS-Programy\program005a-max-min\obj\Debug\net10.0\program005a-max-min.sourcelink.json
+C:\IS\github-PP-is-2026-sk1\IS-Programy\program005a-max-min\bin\Debug\net10.0\program005a-max-min.exe
+C:\IS\github-PP-is-2026-sk1\IS-Programy\program005a-max-min\bin\Debug\net10.0\program005a-max-min.deps.json
+C:\IS\github-PP-is-2026-sk1\IS-Programy\program005a-max-min\bin\Debug\net10.0\program005a-max-min.runtimeconfig.json
+C:\IS\github-PP-is-2026-sk1\IS-Programy\program005a-max-min\bin\Debug\net10.0\program005a-max-min.dll
+C:\IS\github-PP-is-2026-sk1\IS-Programy\program005a-max-min\bin\Debug\net10.0\program005a-max-min.pdb
+C:\IS\github-PP-is-2026-sk1\IS-Programy\program005a-max-min\obj\Debug\net10.0\program005a-max-min.dll
+C:\IS\github-PP-is-2026-sk1\IS-Programy\program005a-max-min\obj\Debug\net10.0\refint\program005a-max-min.dll
+C:\IS\github-PP-is-2026-sk1\IS-Programy\program005a-max-min\obj\Debug\net10.0\program005a-max-min.pdb
+C:\IS\github-PP-is-2026-sk1\IS-Programy\program005a-max-min\obj\Debug\net10.0\program005a-max-min.genruntimeconfig.cache
+C:\IS\github-PP-is-2026-sk1\IS-Programy\program005a-max-min\obj\Debug\net10.0\ref\program005a-max-min.dll
